@@ -49,6 +49,6 @@
     "@resvg/resvg-js": "^2.6.2",
     "mathjax": "^4.1.3",
     "nanum-gothic-coding": "4.0.0",
-    "ws": "^8.21.1"
+    "ws": "^8.23.0"
   }
 }
